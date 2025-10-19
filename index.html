@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yu-Gi-Oh! Card Catalogue</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Yu-Gi-Oh! Card Catalogue</h1>
+    </header>
+
+    <!-- Search Filter -->
+    <div class="search-filter">
+      <input type="text" id="searchInput" placeholder="Search cards..." />
+      <select id="filterSelect">
+        <!-- <option value="">All Types</option>
+        <option value="Normal Monster">Normal Monster</option>
+        <option value="Effect Monster">Effect Monster</option>
+        <option value="Fusion Monster">Fusion Monster</option>
+        <option value="Spell Card">Spell</option>
+        <option value="Trap Card">Trap</option> -->
+      </select>
+      <select id="chunkSizeSelect">
+        <option value="50">Show 50</option>
+        <option value="100">Show 100</option>
+        <option value="150">Show 150</option>
+        <option value="200">Show 200</option>
+      </select>
+      <button id="loadMoreBtn">Load More</button>
+    </div>
+
+    <!-- Card grid -->
+    <div class="card-grid" id="cardGrid">
+      <!-- <div class="card">
+        <img
+          src="https://via.placeholder.com/180x250?text=Card+Image"
+          alt="Card Name"
+        />
+        <h3>Card Name</h3>
+        <p>Monster</p>
+      </div>
+      <div class="card">
+        <img
+          src="https://via.placeholder.com/180x250?text=Card+Image"
+          alt="Card Name"
+        />
+        <h3>Card Name</h3>
+        <p>Spell</p>
+      </div>
+      <div class="card">
+        <img
+          src="https://via.placeholder.com/180x250?text=Card+Image"
+          alt="Card Name"
+        />
+        <h3>Card Name</h3>
+        <p>Trap</p>
+      </div> -->
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
